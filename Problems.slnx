@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="LinkedListsAndHashMaps/LinkedListsAndHashMaps.csproj" />
+  <Project Path="LinkedListsAndHashMaps_Tests/LinkedListsAndHashMaps_Tests.csproj" />
+</Solution>
